@@ -1,4 +1,4 @@
-# 🎓 Student Management System
+       # 🎓 Student Management System
 
 A JavaFX desktop application that performs full **CRUD operations** on a PostgreSQL database. Built as an academic activity to demonstrate the integration of a graphical user interface with a relational database using JDBC.
 
@@ -8,8 +8,8 @@ A JavaFX desktop application that performs full **CRUD operations** on a Postgre
 
 | Technology | Purpose |
 |---|---|
-| Java 21 | Core programming language |
-| JavaFX 21 | GUI framework |
+| Java 26 | Core programming language |
+| JavaFX 26 | GUI framework |
 | FXML + SceneBuilder | UI design |
 | JDBC | Database connectivity |
 | PostgreSQL | Relational database |
